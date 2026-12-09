@@ -85,12 +85,15 @@ Construindo soluções reais para empresas e aprendendo em público. Aberto a op
 - [`CaseTecnico2025`](https://github.com/Lucskrr/CaseTecnico2025) e [`CaseTecnico_2025`](https://github.com/Lucskrr/CaseTecnico_2025): cases técnicos em C e Java.
 - [`task_manager`](https://github.com/Lucskrr/task_manager) e [`shell`](https://github.com/Lucskrr/shell): gerenciador de tarefas e scripts de shell.
 
-## 📊 Estatísticas
+## 🐍 Contribuições
 
 <div align="center">
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Lucskrr&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Lucskrr&layout=compact&theme=tokyonight&hide_border=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lucskrr/Lucskrr/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lucskrr/Lucskrr/output/github-snake.svg">
+  <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/Lucskrr/Lucskrr/output/github-snake.svg">
+</picture>
 
 </div>
 
@@ -99,5 +102,7 @@ Construindo soluções reais para empresas e aprendendo em público. Aberto a op
 <div align="center">
 
 💬 Tem um projeto, uma vaga ou uma ideia? **Vamos conversar!**
+
+![Visitas ao perfil](https://komarev.com/ghpvc/?username=Lucskrr&label=Visitas%20ao%20perfil&color=0A66C2&style=flat-square)
 
 </div>
