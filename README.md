@@ -2,9 +2,9 @@
 
 # Olá, eu sou o Lucca 👋
 
-**Engenharia de Software (Unicesumar) · Formando em dez/2026**<br>Back-end, APIs, automação e Power BI
+**Engenheiro de Software (Unicesumar)**<br>Full Stack · Sistemas, ERP, Power BI e Automação com IA
 
-Estudando, construindo e aprendendo em público. Aberto a oportunidades de estágio, trabalho e projetos freelance.
+Construindo soluções reais para empresas e aprendendo em público. Aberto a oportunidades de trabalho e projetos freelance.
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-lucskrr.github.io-FF8F5A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lucskrr.github.io/?utm_source=github)
 [![GitHub](https://img.shields.io/badge/GitHub-Lucskrr-181717?style=for-the-badge&logo=github)](https://github.com/Lucskrr)
@@ -19,10 +19,12 @@ Estudando, construindo e aprendendo em público. Aberto a oportunidades de está
 
 ## 🧑‍💻 Sobre mim
 
-- 🎓 Cursando **Engenharia de Software na Unicesumar**, com formatura em **dezembro de 2026**. Aprendo na prática: os projetos daqui nasceram de disciplinas, de provas e de problemas reais.
+- 🎓 Formado em **Engenharia de Software pela Unicesumar**. Aprendo na prática: os projetos daqui nasceram de disciplinas, de provas e de problemas reais.
+- 💼 Estágio na **FA Maringá** (indústria de confecção): desenvolvi sistemas do zero, da conversa com os setores até a entrega em produção, e mantive os painéis de Power BI.
+- 🚀 Fundador da **m4kt**: sites, sistemas sob medida, automações e gestão de marketplaces para empresas.
+- 🤖 Uso **IA** no desenvolvimento e em soluções para clientes: integração com APIs de IA (Gemini) e automação de processos.
 - 🛠️ Gosto de **back-end, APIs REST, banco de dados e automação** de tarefas repetitivas.
 - 🧪 Estudo **testes** (TDD, teste estrutural) e boas práticas de código.
-- 🌐 Também faço **sites e landing pages** para profissionais e negócios locais.
 - 📫 Fale comigo pelos links acima. Respondo rápido.
 
 ## 🧰 Tecnologias
@@ -51,11 +53,12 @@ Estudando, construindo e aprendendo em público. Aberto a oportunidades de está
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 
-**Dados, banco e ferramentas**
+**Dados, banco, IA e ferramentas**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -66,7 +69,7 @@ Estudando, construindo e aprendendo em público. Aberto a oportunidades de está
 
 | Projeto | O que é | Tecnologias |
 | --- | --- | --- |
-| **Sistema de Gestão de Produção e Premiação** _(código privado)_ | Sistema web completo: cadastro de colaboradores, cargos e setores, cartão ponto, ocorrências, apuração de prêmio por eficiência, custos por setor com integração ao Power BI e auditoria de acessos (LGPD). | Node.js, TypeScript, Express, Prisma, PostgreSQL, React, Vite, Vitest, Power BI |
+| **Sistema de Gestão de Produção e Premiação** _(FA Maringá · código privado)_ | Sistema web completo: cadastro de colaboradores, cargos e setores, cartão ponto, ocorrências, apuração de prêmio por eficiência, custos por setor com integração ao Power BI e auditoria de acessos (LGPD). | Node.js, TypeScript, Express, Prisma, PostgreSQL, React, Vite, Vitest, Power BI |
 | [**Dashboard de Produção (Power BI)**](https://github.com/Lucskrr/powerbi-producao-dashboard) | Painel de meta, eficiência e prêmio por setor de uma metalúrgica fictícia: ritmo, projeção de fim de mês, fila de ordens de produção e mix de produtos. Modelo estrela com 45 medidas DAX documentadas. | Power BI, DAX, Power Query, TMDL, Python |
 | [**Conversor TOTVS**](https://github.com/Lucskrr/conversor-txt-csv) | Aplicativo desktop que converte relatórios TXT do TOTVS (GERR004 e CDFR054) em CSV, com lote, detecção automática de formato, barra de progresso, logs e instalador. | Python, Tkinter, PyInstaller, Inno Setup |
 | [**Análise de preços de carros**](https://github.com/Lucskrr/TESworkCar_price_prediction) | Sistema web com listagem filtrável, dashboard de gráficos e modelo de machine learning que prevê o preço de um carro. | Django, scikit-learn, Matplotlib, Seaborn, MySQL |
